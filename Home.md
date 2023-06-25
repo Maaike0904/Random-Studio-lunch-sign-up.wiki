@@ -1,1 +1,1 @@
-🌟 Bekijk [hier]() de wiki 🌟
+🌟 Bekijk [hier](https://github.com/Amberhva/Random-Studio-lunch-sign-up/wiki) de wiki 🌟
